@@ -1,0 +1,1427 @@
+{
+  "viable": [
+    {
+      "company": "Windham Capital Partners",
+      "title": "Head of Finance and Fund Administration",
+      "signal": "Healthcare growth equity fund. Fund admin, LP reporting, financial reporting, capital calls, investor relations.",
+      "decision": "Viable High",
+      "score": 0.9,
+      "service_line": "CFO + PSS",
+      "seniority": "Executive",
+      "reason": "PE fund with clear fund admin, financial reporting and IR needs."
+    },
+    {
+      "company": "Radcliffe Capital Management",
+      "title": "Senior Operations Associate",
+      "signal": "$3.5B AUM hedge fund. Operations, NAV packages, audit prep, monthly reports. NOT trading focus.",
+      "decision": "Viable High",
+      "score": 0.87,
+      "service_line": "PSS + DIG",
+      "seniority": "Senior",
+      "reason": "HF with operations and reporting needs — not trading."
+    },
+    {
+      "company": "Stevens Capital Management",
+      "title": "Investment Analyst",
+      "signal": "Quantitative HF, empirical strategies, data infrastructure. External capital.",
+      "decision": "Viable High",
+      "score": 0.85,
+      "service_line": "DIG + PSS",
+      "seniority": "Junior",
+      "reason": "Quant HF with external capital — data, research, IR."
+    },
+    {
+      "company": "PDT Partners",
+      "title": "Investor Operations Associate",
+      "signal": "Quant HF. Collaborate with legal/compliance on NDAs, subscription agreements. Ops is primary, legal is secondary.",
+      "decision": "Viable Medium",
+      "score": 0.72,
+      "service_line": "PSS",
+      "seniority": "Mid",
+      "reason": "Quant HF — PSS applicable. Legal is secondary only."
+    },
+    {
+      "company": "Callodine Group",
+      "title": "Assistant Controller",
+      "signal": "Asset manager, institutional clients, subscription documents, client onboarding, accounting.",
+      "decision": "Viable High",
+      "score": 0.82,
+      "service_line": "CFO + PSS",
+      "seniority": "Mid",
+      "reason": "Asset manager — accounting and subscription docs = CFO + PSS."
+    },
+    {
+      "company": "Ariel Investments",
+      "title": "EM Equity Analyst",
+      "signal": "Global asset management, mutual funds and separate accounts. Internal research team.",
+      "decision": "Viable Medium",
+      "score": 0.7,
+      "service_line": "RIS",
+      "seniority": "Mid",
+      "reason": "AM — Company XYZ pitches as supplemental research extension."
+    },
+    {
+      "company": "San Blas Securities",
+      "title": "Managing Director Investment Banking",
+      "signal": "Boutique IB. Commission is their comp model not a sales exclusion. Work is M&A execution, deal research, financial modelling.",
+      "decision": "Viable Medium",
+      "score": 0.75,
+      "service_line": "RIS + PSS",
+      "seniority": "Executive",
+      "reason": "IB deal execution and research — commission is comp model only."
+    },
+    {
+      "company": "Wellington Management",
+      "title": "Portfolio Integrity / Valuation Analyst",
+      "signal": "Institutional AM, private credit valuation, financial modelling, fundamental research, market research.",
+      "decision": "Viable Medium",
+      "score": 0.72,
+      "service_line": "RIS + DIG",
+      "seniority": "Senior",
+      "reason": "Large institutional AM — valuation and research support."
+    },
+    {
+      "company": "Paxos",
+      "title": "Corporate Development Analyst / Lead",
+      "signal": "Fintech/blockchain infrastructure. M&A lifecycle, financial models, valuation, investor materials, data rooms.",
+      "decision": "Viable Medium",
+      "score": 0.75,
+      "service_line": "RIS + PSS",
+      "seniority": "Senior",
+      "reason": "Corp dev with M&A and financial modelling — any sector is valid."
+    },
+    {
+      "company": "InvoiceCloud",
+      "title": "FP&A Manager / Senior Manager FP&A",
+      "signal": "SaaS/fintech. Revenue forecasting, budgeting, KPI reporting, financial modelling, board materials.",
+      "decision": "Viable Medium",
+      "score": 0.72,
+      "service_line": "CFO",
+      "seniority": "Senior",
+      "reason": "Non-financial company with FP&A signal — CFO service line."
+    },
+    {
+      "company": "Elkano Asset Management",
+      "title": "VP Financial Planning and Analysis",
+      "signal": "FP&A, budgeting, forecasting, financial modelling, strategic insights.",
+      "decision": "Viable High",
+      "score": 0.82,
+      "service_line": "CFO",
+      "seniority": "Executive",
+      "reason": "Asset manager with FP&A leadership — CFO service line."
+    },
+    {
+      "company": "L&G Asset Management",
+      "title": "Associate Private Credit",
+      "signal": "$1.5T AUM institutional AM. Private credit monitoring, financial performance analysis, covenant review, portfolio reporting.",
+      "decision": "Viable High",
+      "score": 0.85,
+      "service_line": "RIS + PSS",
+      "seniority": "Senior",
+      "reason": "Large institutional AM — research and reporting support."
+    },
+    {
+      "company": "Real Capital Solutions",
+      "title": "Financial Analyst",
+      "signal": "RE investment management, $2.5B portfolio. Financial modelling, Argus models, investor reporting, portfolio valuation.",
+      "decision": "Viable High",
+      "score": 0.82,
+      "service_line": "RIS + CFO",
+      "seniority": "Junior",
+      "reason": "RE investment MANAGER raising fund capital — financial modelling and reporting."
+    },
+    {
+      "company": "GEM",
+      "title": "Investment Analyst",
+      "signal": "PE secondaries/co-investments. Financial modelling, due diligence, underwriting PE sponsors, deal analysis.",
+      "decision": "Viable High",
+      "score": 0.85,
+      "service_line": "RIS",
+      "seniority": "Mid",
+      "reason": "PE fund-of-funds — deal research and modelling."
+    },
+    {
+      "company": "Black Kanyon",
+      "title": "VP Finance / CIO",
+      "signal": "PE holding company scaling to $1B AUM. Capital raising support, deal structuring analytics, financial performance, acquisition analysis.",
+      "decision": "Viable High",
+      "score": 0.83,
+      "service_line": "RIS + CFO",
+      "seniority": "Executive",
+      "reason": "PE holding company — financial modelling and deal analytics."
+    },
+    {
+      "company": "Harbor Group Management",
+      "title": "Investment Management Analyst",
+      "signal": "RE investment management with institutional portfolio. Research, portfolio analytics, investor reporting.",
+      "decision": "Viable High",
+      "score": 0.82,
+      "service_line": "RIS + PSS",
+      "seniority": "Mid",
+      "reason": "RE investment MANAGER raising fund capital — not an operator."
+    },
+    {
+      "company": "Régie CIFI",
+      "title": "CFO",
+      "signal": "CFO role with financial planning, reporting, analysis, risk assessment, strategic support — non-discretionary finance.",
+      "decision": "Viable High",
+      "score": 0.85,
+      "service_line": "CFO",
+      "seniority": "Executive",
+      "reason": "CFO hire — interim support and team extension."
+    },
+    {
+      "company": "Newity",
+      "title": "Accounting role",
+      "signal": "Growth-stage company. Books, AP/AR, reconciliations, journal entries, month-end and year-end close.",
+      "decision": "Viable High",
+      "score": 0.82,
+      "service_line": "CFO",
+      "seniority": "Mid",
+      "reason": "Classic corporate accounting — CFO service line."
+    },
+    {
+      "company": "Logos Development",
+      "title": "Investment Associate",
+      "signal": "Real estate development company with institutional investor capital. CFO-type financial work, financial planning, reporting, analysis.",
+      "decision": "Viable High",
+      "score": 0.82,
+      "service_line": "CFO + RIS",
+      "seniority": "Mid",
+      "reason": "RE developer with investor capital and analytical finance needs — CFO + RIS applicable."
+    },
+    {
+      "company": "Sobha Realty",
+      "title": "Senior Director Finance",
+      "signal": "Real estate developer. Role: financial modelling, transaction support, capital analytics, execution-oriented finance operations.",
+      "decision": "Viable High",
+      "score": 0.83,
+      "service_line": "RIS + CFO",
+      "seniority": "Executive",
+      "reason": "RE developer with institutional capital. Role is financial modelling and transaction analytics — RIS + CFO. Company type alone did not exclude."
+    },
+    {
+      "company": "Monticello Associates",
+      "title": "Associate Equity Research",
+      "signal": "Investment consulting firm advising foundations and endowments. Backend research, data management, reporting.",
+      "decision": "Viable Medium",
+      "score": 0.7,
+      "service_line": "RIS + DIG",
+      "seniority": "Mid",
+      "reason": "Investment consultant — advisory is their product but backend research, data, reporting = Company XYZ RIS + DIG."
+    },
+    {
+      "company": "Genstone Asset Management",
+      "title": "AVP Asset Management Analytics",
+      "signal": "Partners with institutional investors to manage business-purpose real estate loans. Data-driven solutions, analytics role.",
+      "decision": "Viable High",
+      "score": 0.82,
+      "service_line": "DIG + PSS",
+      "seniority": "Senior",
+      "reason": "Institutional RE loan manager with data analytics needs — DIG services directly applicable."
+    },
+    {
+      "company": "Concord Summit Capital",
+      "title": "Senior Managing Director",
+      "signal": "Premier nationwide intermediary between sponsors and capital providers in commercial RE transactions. Deal tracking, list building, data room.",
+      "decision": "Viable Medium",
+      "score": 0.72,
+      "service_line": "PSS",
+      "seniority": "Executive",
+      "reason": "Capital markets intermediary — deal tracking, list building, data room management = PSS applicable."
+    },
+    {
+      "company": "Sabra Health Care REIT",
+      "title": "Director Investments",
+      "signal": "Healthcare REIT with institutional investors. Publicly traded REIT. NOT an RE operator.",
+      "decision": "Viable High",
+      "score": 0.82,
+      "service_line": "RIS + PSS",
+      "seniority": "Executive",
+      "reason": "REIT — never apply Exclusion 2. Investment research and IR support applicable."
+    },
+    {
+      "company": "Healthcare Realty",
+      "title": "Director of Corporate Finance",
+      "signal": "Publicly traded REIT (NYSE: HR). Corporate Finance role — financial planning, reporting, capital markets analytics.",
+      "decision": "Viable High",
+      "score": 0.82,
+      "service_line": "CFO + RIS",
+      "seniority": "Executive",
+      "reason": "Publicly traded REIT — CFO + RIS applicable. Exclusion 2 never applies to REITs."
+    },
+    {
+      "company": "IMRF",
+      "title": "Investment Analyst Private Markets",
+      "signal": "Public pension fund. Investment Analyst role focused on private markets analysis and due diligence.",
+      "decision": "Viable Medium",
+      "score": 0.7,
+      "service_line": "RIS",
+      "seniority": "Mid",
+      "reason": "Public pension fund — company type alone does not exclude when role is analytical investment work."
+    },
+    {
+      "company": "Harbor Group International",
+      "title": "Investment Management Analyst",
+      "signal": "Leading commercial RE investment manager overseeing diversified RE portfolio for institutional investors.",
+      "decision": "Viable High",
+      "score": 0.85,
+      "service_line": "RIS + PSS",
+      "seniority": "Mid",
+      "reason": "RE investment MANAGER raising institutional capital — not an operator."
+    },
+    {
+      "company": "Savanna",
+      "title": "Any analytical finance/data/research role",
+      "signal": "RE private equity and credit firm with institutional investors. Acquires, develops and manages commercial RE with institutional LP capital.",
+      "decision": "Viable Medium",
+      "score": 0.72,
+      "service_line": "RIS + CFO",
+      "seniority": "Mid",
+      "reason": "RE PE with institutional capital — company passes. CONTENTION: direct LP/investor external engagement → escalate to Review."
+    },
+    {
+      "company": "AJ Capital Partners",
+      "title": "Any analytical finance/data/research role",
+      "signal": "RE investment and development firm with institutional capital.",
+      "decision": "Viable Medium",
+      "score": 0.7,
+      "service_line": "RIS + CFO",
+      "seniority": "Mid",
+      "reason": "RE investment manager with institutional capital — company passes. CONTENTION: stakeholder tours / external representation → escalate to Review."
+    },
+    {
+      "company": "PRG Real Estate",
+      "title": "Asset Management Analyst",
+      "signal": "Multifamily real estate owner-operator. Role: financial modelling, portfolio analysis, investor reporting, asset performance tracking.",
+      "decision": "Viable Medium",
+      "score": 0.7,
+      "service_line": "CFO + RIS",
+      "seniority": "Junior",
+      "reason": "Company type alone does not exclude. Role has clear analytical finance signals — financial modelling, portfolio analysis, investor reporting. CFO + RIS applicable."
+    },
+    {
+      "company": "Future Standard",
+      "title": "Research Associate",
+      "signal": "Global alternative asset manager, $93B AUM, private equity, credit, real estate, infrastructure. 30+ year track record.",
+      "decision": "Viable High",
+      "score": 0.88,
+      "service_line": "RIS + PSS",
+      "seniority": "Mid",
+      "reason": "Large global AM with institutional capital — strong RIS + PSS fit."
+    },
+    {
+      "company": "Mossanen Group",
+      "title": "Financial Analyst",
+      "signal": "Development and Property Management Company. Extremely thin JD. Role is Financial Analyst — analytical finance title.",
+      "decision": "Viable Medium",
+      "score": 0.65,
+      "service_line": "CFO + RIS",
+      "seniority": "Junior",
+      "reason": "Company type alone cannot exclude. JD is minimal — only company description present. Role title is Financial Analyst which is a clear analytical finance signal. Pass to AI. Company type alone does not exclude per Core Principle 1."
+    },
+    {
+      "company": "Brightstar Communities",
+      "title": "Senior Financial Analyst",
+      "signal": "Affordable housing developer. Role is Senior Financial Analyst — analytical finance role.",
+      "decision": "Viable Medium",
+      "score": 0.68,
+      "service_line": "CFO",
+      "seniority": "Senior",
+      "reason": "RE developer / affordable housing company. Role is Senior Financial Analyst — analytical finance role overrides company type. Company alone cannot exclude. CFO service line applicable."
+    },
+    {
+      "company": "Onity Mortgage",
+      "title": "Senior Strategic Financial Analyst",
+      "signal": "Non-bank mortgage servicer and originator. Role is Senior Strategic Financial Analyst — not an origination or servicing execution role.",
+      "decision": "Viable Medium",
+      "score": 0.68,
+      "service_line": "CFO + RIS",
+      "seniority": "Senior",
+      "reason": "Mortgage servicer/originator company — but role is Senior Strategic Financial Analyst (strategic finance, analytics). Role is clearly not loan origination or servicing execution. Company type alone cannot exclude. CFO + RIS applicable."
+    },
+    {
+      "company": "Vestwell",
+      "title": "Senior Associate, Strategic Finance - GTM",
+      "signal": "Fintech platform for workplace savings. 0B in assets. Role is Strategic Finance — FP&A, GTM analytics.",
+      "decision": "Viable Medium",
+      "score": 0.72,
+      "service_line": "CFO",
+      "seniority": "Mid",
+      "reason": "Fintech company with clear strategic finance / FP&A role signal. Non-financial company hiring for financial modelling / analytics = Viable per updated rule. CFO service line applicable."
+    },
+    {
+      "company": "Signorelli Company",
+      "title": "Senior Investment Analyst",
+      "signal": "Large RE developer in Texas. ~B in projects. Role is Senior Investment Analyst — analytical investment role.",
+      "decision": "Viable Medium",
+      "score": 0.7,
+      "service_line": "RIS + CFO",
+      "seniority": "Senior",
+      "reason": "RE developer — but role is Senior Investment Analyst which is a clear analytical finance signal. Company type alone cannot exclude. RIS + CFO applicable."
+    },
+    {
+      "company": "Maine Public Employees Retirement System (MainePERS)",
+      "title": "Chief Financial Officer",
+      "signal": "Public pension fund. CFO role — financial administration, investment administration, financial planning.",
+      "decision": "Viable High",
+      "score": 0.82,
+      "service_line": "CFO",
+      "seniority": "Executive",
+      "reason": "Institutional asset owner — strong Company XYZ fit. CFO hiring gap = ideal interim support use case. Public pension fund with senior finance role = Viable."
+    },
+    {
+      "company": "Overland Group",
+      "title": "Asset Management and Capital Markets Analyst",
+      "signal": "Vertically integrated RE developer/operator. Role is Asset Management + Capital Markets Analyst — analytical finance role.",
+      "decision": "Viable Medium",
+      "score": 0.7,
+      "service_line": "RIS + CFO",
+      "seniority": "Junior",
+      "reason": "RE developer/operator but role covers asset management and capital markets analytics — both within Company XYZ RIS + CFO scope. Company type alone cannot exclude when role is analytical finance."
+    },
+    {
+      "company": "West 4th Capital",
+      "title": "Investment Banking Analyst / Associate / Vice President",
+      "signal": "IB boutique. Analyst/Associate role responsibilities from JD images: financial modelling, valuation, DCF, CIM preparation, due diligence document gathering, industry research, investment memos, supporting senior bankers. Pure analytical backend.",
+      "decision": "Viable High",
+      "score": 0.85,
+      "service_line": "RIS",
+      "seniority": "Mid",
+      "reason": "IB boutique with Analyst/Associate role doing financial modelling, valuation, CIM prep, due diligence, research — exactly Company XYZ RIS scope. Role responsibilities are analytical backend, not client-facing transaction execution."
+    },
+    {
+      "company": "Bigelow LLC",
+      "title": "Associate",
+      "signal": "M&A advisor for Entrepreneur Owner-Managers. Associate role responsibilities from JD images: building complex financial models, financial analysis within accounting statements, CIM preparation, teasers, management presentations, due diligence document gathering, industry research.",
+      "decision": "Viable High",
+      "score": 0.85,
+      "service_line": "RIS",
+      "seniority": "Mid",
+      "reason": "M&A advisory boutique but Associate role is pure analytical backend — financial modelling, CIM preparation, due diligence, research. Identical to Company XYZ RIS work. Company does advisory, role is not the advisory product."
+    },
+    {
+      "company": "Plethora Businesses",
+      "title": "Senior Associate – M&A Advisory",
+      "signal": "M&A firm for business sales, mergers, acquisitions, valuations. Senior Associate role — analytical support for deal execution, valuation, corporate strategy.",
+      "decision": "Viable Medium",
+      "score": 0.75,
+      "service_line": "RIS",
+      "seniority": "Senior",
+      "reason": "M&A firm but Senior Associate role involves backend analytical work — valuations, deal analysis, research. Company advises, role supports analytically."
+    },
+    {
+      "company": "Physician Growth Partners (PGP)",
+      "title": "Investment Banking Associate",
+      "signal": "Sell-side IB firm for healthcare M&A. $3B+ in closed transactions. Investment Banking Associate role — deal support, modelling, due diligence.",
+      "decision": "Viable High",
+      "score": 0.82,
+      "service_line": "RIS",
+      "seniority": "Mid",
+      "reason": "Sell-side IB Associate doing analytical backend work — financial modelling, deal support, due diligence. Not leading client transactions. RIS applicable."
+    },
+    {
+      "company": "Tall Oaks Partners",
+      "title": "Valuation Associate",
+      "signal": "Independent full-service valuation and advisory firm. IRC 409A, ASC 820, financial reporting valuations for PE, IM, public and private companies.",
+      "decision": "Viable High",
+      "score": 0.87,
+      "service_line": "RIS",
+      "seniority": "Mid",
+      "reason": "Valuation Associate doing IRC 409A, ASC 820 — exactly Company XYZ RIS scope. Non-discretionary analytical deliverables. Company XYZ provides portfolio valuations as a core service. Highly viable."
+    },
+    {
+      "company": "BPCE Equipment Solutions",
+      "title": "Credit Analyst",
+      "signal": "Worldwide leader in equipment finance, €14.5B portfolio, 1,600 staff. Credit Analyst role — internal analytical role at a major financial institution.",
+      "decision": "Viable High",
+      "score": 0.8,
+      "service_line": "RIS + CFO",
+      "seniority": "Mid",
+      "reason": "Large institutional equipment finance firm. Credit Analyst is an internal analytical role — credit analysis, portfolio monitoring, financial assessment. Not client-facing advisory. RIS + CFO applicable."
+    },
+    {
+      "company": "Primary Venture Partners",
+      "title": "Senior Associate, Fintech & Enterprise AI",
+      "signal": "World's largest early stage VC firm, $1B AUM. Senior Associate doing investment analysis, due diligence, financial modelling, market research for early stage startups.",
+      "decision": "Viable High",
+      "score": 0.85,
+      "service_line": "RIS",
+      "seniority": "Mid",
+      "reason": "VC firm with institutional AUM. Senior Associate role doing investment analysis, due diligence, financial modelling = Company XYZ RIS. Company type = institutional investment firm. Role is backend analytical work not client-facing advisory."
+    },
+    {
+      "company": "Tecum Capital",
+      "title": "Private Equity Analyst/Associate",
+      "signal": "PE firm. Financial modeling, valuation, due diligence, portfolio monitoring, industry research.",
+      "decision": "Viable High",
+      "score": 0.9,
+      "service_line": "RIS",
+      "seniority": "Junior",
+      "reason": "PE firm with Analyst/Associate role doing financial modelling, valuation, due diligence, portfolio monitoring = exactly Company XYZ RIS scope."
+    },
+    {
+      "company": "Dawn Group International",
+      "title": "Director of Capital Markets",
+      "signal": "Integrated holding company with RE and finance subsidiaries. Director of Capital Markets role.",
+      "decision": "Viable Medium",
+      "score": 0.7,
+      "service_line": "RIS + CFO",
+      "seniority": "Executive",
+      "reason": "Holding company with capital markets function. Director of Capital Markets = financial analytics and capital markets support."
+    },
+    {
+      "company": "RMR Group",
+      "title": "Senior Associate, Asset Management (Residential Investments)",
+      "signal": "$40B AUM institutional RE manager. Role: lead preparation of property business plans, financial modelling, investor reporting, valuation, communicating with equity partners.",
+      "decision": "Viable High",
+      "score": 0.82,
+      "service_line": "RIS + CFO",
+      "seniority": "Mid",
+      "reason": "Large institutional RE manager with equity partners and $40B AUM. Senior Associate role involves financial modelling, investor reporting, valuation, business plan preparation = Company XYZ RIS + CFO. Despite 'directing properties' language, this is analytical oversight at an institutional firm, not independent external representation. Key distinction: institutional scale + analytical role = Viable."
+    },
+    {
+      "company": "Sterling Organization",
+      "title": "Analyst, Asset Management",
+      "signal": "Private equity RE firm. Analyst role: financial modelling, investor reporting, analytics, business plan execution, performance metrics, AI-enabled tools.",
+      "decision": "Viable High",
+      "score": 0.85,
+      "service_line": "RIS + CFO",
+      "seniority": "Junior",
+      "reason": "PE RE firm. Analyst role doing financial modelling, investor reporting, analytics, performance metrics = exactly Company XYZ RIS + CFO scope. 'Draft and refine quarterly and annual investor reporting' + 'financial models, analyze large datasets' = clear analytical support role."
+    },
+    {
+      "company": "Hirtle & Co.",
+      "title": "Private Equity Investment Analyst",
+      "signal": "Investment office serving non-profits and philanthropic families. PE Investment Analyst role: PE due diligence, portfolio monitoring, financial modelling, co-investments, fund of funds analysis.",
+      "decision": "Viable High",
+      "score": 0.85,
+      "service_line": "RIS",
+      "seniority": "Junior",
+      "reason": "Despite company serving families/non-profits, the ROLE is institutional PE investment analysis — due diligence, portfolio monitoring, financial modelling, co-investments. The role is analytical institutional finance = Company XYZ RIS. Company serving non-profits does not make the role personal wealth management."
+    },
+    {
+      "company": "Clearsight Advisors",
+      "title": "Investment Banking Associate",
+      "signal": "IB firm, registered broker-dealer. Associate role: financial modelling, valuation, deal execution support, client presentations, transaction management.",
+      "decision": "Viable Medium",
+      "score": 0.78,
+      "service_line": "RIS",
+      "seniority": "Mid",
+      "reason": "IB boutique with BD registration. IB Associate role involves financial modelling, valuation, deal execution support — analytical backend work = Company XYZ RIS. BD registration alone does not exclude — the role is not client-facing brokerage execution. Associates support MDs analytically."
+    },
+    {
+      "company": "Birgo Realty",
+      "title": "Senior Associate - Asset Management",
+      "signal": "PE RE firm $350M AUM, 3600 units. Senior Associate doing financial modelling, budget analysis, variance reporting, investor reporting, LP updates.",
+      "decision": "Viable High",
+      "score": 0.83,
+      "service_line": "RIS + CFO",
+      "seniority": "Mid",
+      "reason": "PE RE firm with institutional capital. Senior Associate role doing financial modelling, investor reporting, LP updates, budget variance analysis = Company XYZ RIS + CFO. Clear analytical support role at an institutional RE firm."
+    },
+    {
+      "company": "Mark IV Capital",
+      "title": "Financial Analyst",
+      "signal": "Privately held RE investment platform, commercial RE and PE since 1974. Financial Analyst doing financial models, acquisition analysis, due diligence, market research.",
+      "decision": "Viable High",
+      "score": 0.85,
+      "service_line": "RIS",
+      "seniority": "Junior",
+      "reason": "RE investment firm with PE component. Financial Analyst doing financial modelling, acquisition due diligence, market research = Company XYZ RIS. Classic analytical role at an institutional RE investment firm."
+    },
+    {
+      "company": "Hilltop Residential",
+      "title": "Investment Analyst",
+      "signal": "Multifamily RE investment company, $2B properties, 40 communities. Investment Analyst doing financial modelling, acquisition underwriting, due diligence, portfolio analysis, investor reporting.",
+      "decision": "Viable High",
+      "score": 0.85,
+      "service_line": "RIS",
+      "seniority": "Junior",
+      "reason": "Institutional multifamily RE investment company with $2B AUM. Investment Analyst role doing financial modelling, acquisition underwriting, due diligence = Company XYZ RIS. Despite vertically integrated structure, role is pure analytical support."
+    },
+    {
+      "company": "City Capital Advisors",
+      "title": "Experienced Investment Banking Analyst",
+      "signal": "Boutique IB in Chicago. Analyst role: valuation models, buyer/investor profiles, transaction marketing materials, data room management, working with MDs throughout transaction execution. Must be comfortable in front of clients but primarily backend analytical.",
+      "decision": "Viable High",
+      "score": 0.85,
+      "service_line": "RIS",
+      "seniority": "Junior",
+      "reason": "IB boutique Analyst/Associate doing financial modelling, valuation, CIM prep, data room, deal support = Company XYZ RIS scope. Client interaction mentioned as secondary context — does not override the analytical primary function. Even when JD says 'comfortable in front of clients', if core responsibilities are financial modelling and deal preparation, classify as Viable."
+    }
+  ],
+  "review": [
+    {
+      "company": "Kilroy Realty",
+      "title": "Director Investments",
+      "signal": "Publicly traded REIT (NYSE: KRC). Office, life science, residential portfolio.",
+      "decision": "Viable",
+      "score": 0.72,
+      "service_line": "RIS + PSS",
+      "seniority": "Executive",
+      "reason": "REIT — never apply Exclusion 2. Updated from Review to Viable per latest baseline. Product-type knowledge contention noted but does not override viable classification."
+    },
+    {
+      "company": "Be Aviv",
+      "title": "Finance and Operations role",
+      "signal": "RE development and finance company. Accounting, audit support, LP onboarding KYC.",
+      "decision": "Review",
+      "score": 0.5,
+      "service_line": "CFO",
+      "seniority": "Mid",
+      "reason": "Accounting = viable (CFO service line). Cash management = NOT viable (operational treasury, not analytical). LP onboarding KYC = contention. Human review needed to determine whether accounting or cash management is primary."
+    },
+    {
+      "company": "Reynolds Asset Management",
+      "title": "Asset Manager — Multifamily Portfolio",
+      "signal": "Vertically integrated commercial RE investment and development firm. Multifamily.",
+      "decision": "Review",
+      "score": 0.5,
+      "service_line": "CFO",
+      "seniority": "Mid",
+      "reason": "Mixed signals — RE investment and development with possible analytical finance scope. Human review needed to determine if role is asset management coordination or external representation."
+    },
+    {
+      "company": "Firepower Capital",
+      "title": "Associate M&A Advisory",
+      "signal": "M&A advisory boutique that also manages own funds. Hybrid model.",
+      "decision": "Review",
+      "score": 0.5,
+      "service_line": "RIS",
+      "seniority": "Mid",
+      "reason": "M&A advisory + own funds hybrid. If role is pure advisory product → Not Viable. If financial modelling/research backend present → Viable. Human review needed."
+    },
+    {
+      "company": "Bigelow LLC",
+      "title": "Associate",
+      "signal": "M&A advisory firm focused on sell-side advisory for Entrepreneur Owner-Managers.",
+      "decision": "Review",
+      "score": 0.45,
+      "service_line": "RIS",
+      "seniority": "Mid",
+      "reason": "M&A advisory firm — exclusion only applies if role IS the advisory product. Must check JD for backend financial modelling or research signals before excluding."
+    },
+    {
+      "company": "MergerTech",
+      "title": "Investment Banking Associate",
+      "signal": "JD is only company description, no role responsibilities.",
+      "decision": "Review",
+      "score": 0.5,
+      "service_line": "RIS",
+      "seniority": "Mid",
+      "reason": "SHORT JD — only company description present. Cannot assess role from company description alone. Send to human review."
+    },
+    {
+      "company": "Brooks Growth Partners",
+      "title": "Vice President of Finance / Controller",
+      "signal": "JD is 5 words: 'Independent Sponsor based in Salt Lake City, UT'",
+      "decision": "Review",
+      "score": 0.5,
+      "service_line": "CFO",
+      "seniority": "Senior",
+      "reason": "SHORT JD — 5 words total. Despite strong VP Finance title, insufficient content for automated scoring. Human review required."
+    },
+    {
+      "company": "Fundo LLC",
+      "title": "Financial Controller",
+      "signal": "Merchant cash advance provider focused on gig economy financing. Financial Controller role — internal finance/accounting. JD is company description with no role-specific responsibilities listed.",
+      "decision": "Review",
+      "score": 0.5,
+      "service_line": "CFO",
+      "seniority": "Mid",
+      "reason": "Company type = lender (acceptable). Role = Financial Controller = internal finance. However JD has no role-specific content — only company description. Send to human review. If role responsibilities confirm internal accounting/finance → Viable (CFO service line)."
+    },
+    {
+      "company": "Lendio",
+      "title": "Senior Financial Analyst",
+      "signal": "Fintech lending marketplace connecting small businesses with lenders. $16B+ facilitated. Senior Financial Analyst role — internal finance at a technology platform company.",
+      "decision": "Review",
+      "score": 0.5,
+      "service_line": "CFO + DIG",
+      "seniority": "Senior",
+      "reason": "Fintech platform (not a lender — they connect borrowers with lenders). Senior Financial Analyst = internal finance role. JD is mostly company description with limited role content. Send to human review. If role confirms FP&A/analytics → Viable (CFO + DIG)."
+    },
+    {
+      "company": "Chronic Capital",
+      "title": "Associate Investment Banking Investor Relations",
+      "signal": "Boutique IB focused on capital raises. Role: investor outreach, CRM management, investor database, data room management, pipeline tracking, prepare investor materials. FINRA licenses required.",
+      "decision": "Review Medium",
+      "score": 0.55,
+      "service_line": "PSS + RIS",
+      "seniority": "Mid",
+      "reason": "Role is investor relations and CRM management — backend IR/CRM support falls under PSS. However role also has BD/origination signals (build investor network, serve as primary point of contact with capital providers). Borderline between PSS support and Role Exclusion 17 (client servicing primary). Send to Review. If primary function is backend CRM/IR management → Viable (PSS). If primary function is external relationship management for deal origination → Not Viable."
+    }
+  ],
+  "not_viable": [
+    {
+      "company": "Venturity",
+      "title": "CFO Advisory Team",
+      "signal": "Provides full turnkey outsourced CFO services.",
+      "exclusion": "Exclusion 1 — direct competitor selling our CFO service line.",
+      "key_signals": [
+        "outsourced CFO",
+        "fractional CFO",
+        "CFO advisory"
+      ]
+    },
+    {
+      "company": "Cartesian FinOp Partners",
+      "title": "Associate Accounting and Finance",
+      "signal": "Provides outsourced finance, accounting, and investment operations to family offices and private funds.",
+      "exclusion": "Exclusion 1 — direct competitor.",
+      "key_signals": [
+        "outsourced finance",
+        "outsourced accounting",
+        "investment operations for others"
+      ]
+    },
+    {
+      "company": "Linnovate Partners",
+      "title": "Assistant Fund Accounting Manager",
+      "signal": "Fund administration services provider — fund admin, investor relations, regulatory compliance, portfolio monitoring, reporting services to clients.",
+      "exclusion": "Exclusion 1 — direct competitor. Sells outsourced fund administration identical to Company XYZ PSS + CFO service lines.",
+      "key_signals": [
+        "fund administration services",
+        "fund admin",
+        "outsourced operations to clients"
+      ]
+    },
+    {
+      "company": "Gelt Financial",
+      "title": "Real Estate Analyst",
+      "signal": "Private commercial RE lender. Bridge loans, construction loans, mortgage products.",
+      "exclusion": "Exclusion 2 — pure RE lender.",
+      "key_signals": [
+        "bridge loans",
+        "construction loans",
+        "loan originations",
+        "mortgage products"
+      ]
+    },
+    {
+      "company": "Arixa Capital",
+      "title": "Assistant Portfolio Manager",
+      "signal": "Bridge, construction, and renovation loans. $7B in loan originations.",
+      "exclusion": "Exclusion 2 — pure RE bridge/construction lender.",
+      "key_signals": [
+        "bridge loans",
+        "renovation loans",
+        "loan originations",
+        "private lender"
+      ]
+    },
+    {
+      "company": "Haversine Funding",
+      "title": "VP Business Development Lender Finance",
+      "signal": "Provides lender finance solutions to specialty finance lenders.",
+      "exclusion": "Exclusion 2 — financial lender + Role Exclusion 10 (BD/sales primary).",
+      "key_signals": [
+        "lender finance",
+        "specialty finance lender",
+        "funding solutions"
+      ]
+    },
+    {
+      "company": "Silverstein Properties",
+      "title": "Associate",
+      "signal": "Vertically integrated RE developer and manager. No LP fund capital raised from institutional investors.",
+      "exclusion": "Exclusion 2 — RE developer/operator with no institutional LP capital.",
+      "key_signals": [
+        "real estate developer",
+        "property management",
+        "vertically integrated",
+        "construction",
+        "no fund capital raised"
+      ]
+    },
+    {
+      "company": "Renters Warehouse",
+      "title": "Accounting Manager",
+      "signal": "Residential property management company managing rental properties for individual landlords.",
+      "exclusion": "Exclusion 2 — pure RE property manager.",
+      "key_signals": [
+        "property management",
+        "rental properties",
+        "landlord"
+      ]
+    },
+    {
+      "company": "Ryan Companies",
+      "title": "Associate Asset Management",
+      "signal": "Commercial RE services firm — design, build, develop, own and manage commercial properties.",
+      "exclusion": "Exclusion 2 — RE developer/operator.",
+      "key_signals": [
+        "real estate development",
+        "design build",
+        "property management"
+      ]
+    },
+    {
+      "company": "Roers Companies",
+      "title": "Financial Systems Analyst",
+      "signal": "Multifamily RE developer. Primary role is Yardi implementation and configuration.",
+      "exclusion": "Exclusion 2 + Role Exclusion 14 — RE developer + Yardi implementation primary.",
+      "key_signals": [
+        "Yardi implementation",
+        "multifamily developer"
+      ]
+    },
+    {
+      "company": "Highland Consulting Associates",
+      "title": "Investment Consultant",
+      "signal": "Fee-only consulting to institutional investors. Product IS fiduciary advisory.",
+      "exclusion": "Formal Activity Exclusion A — fiduciary advisory.",
+      "key_signals": [
+        "fee-only consulting",
+        "fiduciary",
+        "investment advisory"
+      ]
+    },
+    {
+      "company": "Kimblewick",
+      "title": "Strategic Finance Principal",
+      "signal": "Boutique finance advisory firm providing financial, operational, strategic services to PE-owned businesses.",
+      "exclusion": "Exclusion 1 — competitor-adjacent advisory firm selling financial services.",
+      "key_signals": [
+        "finance advisory",
+        "outsourced finance",
+        "strategic advisory to PE-owned firms"
+      ]
+    },
+    {
+      "company": "Andra Partners",
+      "title": "Director M&A Originations",
+      "signal": "Buy-side M&A origination firm. Core product is deal sourcing.",
+      "exclusion": "Role exclusion — role IS the advisory/origination product.",
+      "key_signals": [
+        "deal origination",
+        "M&A sourcing",
+        "buy-side origination as primary"
+      ]
+    },
+    {
+      "company": "Carrington Research",
+      "title": "Junior Analyst",
+      "signal": "Deal research collective doing M&A idea generation. They ARE the research service.",
+      "exclusion": "Exclusion 1 — research firm is a competitor.",
+      "key_signals": [
+        "deal research collective",
+        "M&A idea generation",
+        "research as their product"
+      ]
+    },
+    {
+      "company": "Concord Advisory Group",
+      "title": "Portfolio Administrator",
+      "signal": "$46B under advisory. Fiduciary consulting to institutional investors.",
+      "exclusion": "Formal Activity Exclusion A — fiduciary investment consulting.",
+      "key_signals": [
+        "investment consulting",
+        "under advisory",
+        "fiduciary"
+      ]
+    },
+    {
+      "company": "Chandler Asset Management",
+      "title": "Assistant Portfolio Manager",
+      "signal": "Trading and portfolio management as central function, frequent communication on trade execution.",
+      "exclusion": "Role Exclusion 12 — trading as key function.",
+      "key_signals": [
+        "portfolio management",
+        "trade execution",
+        "trading as central function"
+      ]
+    },
+    {
+      "company": "VWH Capital Management",
+      "title": "Associate Transaction Manager",
+      "signal": "PE/distressed debt firm. Role: bid stipulations, residential mortgage contracts, servicing transfers.",
+      "exclusion": "Role Exclusion 16 — mortgage/loan execution as primary function.",
+      "key_signals": [
+        "bid stipulations",
+        "residential mortgage contracts",
+        "servicing transfers"
+      ]
+    },
+    {
+      "company": "3CDC",
+      "title": "Accounting Director",
+      "signal": "Nonprofit RE development and finance corporation.",
+      "exclusion": "Exclusion 4 — nonprofit/public sector.",
+      "key_signals": [
+        "nonprofit",
+        "community development corporation"
+      ]
+    },
+    {
+      "company": "EP Wealth Advisors",
+      "title": "Wealth Management Associate",
+      "signal": "Financial planning for individuals and families.",
+      "exclusion": "Formal Activity Exclusion B — Financial Planning for individuals.",
+      "key_signals": [
+        "financial planning",
+        "individuals and families",
+        "retirement planning"
+      ]
+    },
+    {
+      "company": "Domain Money",
+      "title": "Head of Financial Planning",
+      "signal": "Financial planning, tax services, investment management for individuals. CFP required.",
+      "exclusion": "Formal Activity Exclusions B + C.",
+      "key_signals": [
+        "financial planning",
+        "CFP",
+        "individual clients",
+        "tax services for clients"
+      ]
+    },
+    {
+      "company": "CCR Wealth Management",
+      "title": "Investment Associate",
+      "signal": "Personal wealth management for individuals and families. Portfolio trading, rebalancing.",
+      "exclusion": "Formal Activity Exclusion C + Role Exclusion 12.",
+      "key_signals": [
+        "wealth management for individuals",
+        "client portfolios",
+        "trading for clients"
+      ]
+    },
+    {
+      "company": "First Tech Federal Credit Union",
+      "title": "Financial Planning Analyst",
+      "signal": "Retail credit union. Role applies Funds Transfer Pricing and RAROC.",
+      "exclusion": "Exclusion 3 — retail credit union. Analytical role override removed in v15.",
+      "key_signals": [
+        "credit union",
+        "Funds Transfer Pricing",
+        "RAROC",
+        "member segment"
+      ]
+    },
+    {
+      "company": "Column",
+      "title": "Partner Diligence",
+      "signal": "Fintech bank. End-to-end ownership of Third-Party Risk Management Framework.",
+      "exclusion": "Role Exclusion 15 — compliance as primary function.",
+      "key_signals": [
+        "Third-Party Risk Management",
+        "TPRM",
+        "compliance framework ownership"
+      ]
+    },
+    {
+      "company": "Numera",
+      "title": "Business Development Manager",
+      "signal": "Sells outsourced accounting and CFO advisory. Revenue targets as primary KRA.",
+      "exclusion": "Exclusion 1 + Role Exclusion 10.",
+      "key_signals": [
+        "new business development",
+        "revenue targets",
+        "sales lifecycle"
+      ]
+    },
+    {
+      "company": "Post Oak Group",
+      "title": "Director Investment Banking Transaction Lead",
+      "signal": "Boutique IB. Role is primary representative of seller in M&A transactions.",
+      "exclusion": "Role exclusion — the Director IS the deal/advisory product.",
+      "key_signals": [
+        "primary representative of seller",
+        "lead all parties",
+        "transaction lead"
+      ]
+    },
+    {
+      "company": "Wellington Management (second role)",
+      "title": "Senior Private Investment Valuation Analyst",
+      "signal": "Primary function: reviewing legal documents (Credit Agreements, SPAs, ROFRs).",
+      "exclusion": "Role Exclusion 15 — legal document review as primary function.",
+      "key_signals": [
+        "reviewing legal documents",
+        "Credit Agreements",
+        "SPAs",
+        "ROFRs"
+      ]
+    },
+    {
+      "company": "Mymon Equities",
+      "title": "RE Acquisition Associate",
+      "signal": "Cold calling, telemarketing, high-volume phone sales, commission sales as primary.",
+      "exclusion": "Role Exclusion 10 — sales/telemarketing as primary.",
+      "key_signals": [
+        "cold calling",
+        "telemarketing",
+        "commission",
+        "phone sales"
+      ]
+    },
+    {
+      "company": "Thorofare Capital",
+      "title": "Director of Asset Management",
+      "signal": "RE debt manager originating bridge loans for transitional properties. Director of Asset Management.",
+      "exclusion": "Exclusion 2 (RE lender) + Role Exclusion 18 (primary asset manager). Both the company (bridge lender) and the role (Director owning the asset portfolio) are excluded.",
+      "key_signals": [
+        "bridge loans primary",
+        "originating loans",
+        "RE debt manager",
+        "director asset management primary"
+      ]
+    },
+    {
+      "company": "Gamma",
+      "title": "Investment Operations / Portfolio Support",
+      "signal": "Fixed income firm. Trading corporate debt via MarketAxess/Bloomberg AND portfolio construction for clients.",
+      "exclusion": "Role Exclusion 12 + 17 — trading + client portfolio servicing.",
+      "key_signals": [
+        "trading corporate debt",
+        "client portfolios multi-asset"
+      ]
+    },
+    {
+      "company": "Income Research + Management",
+      "title": "AVP Portfolio Accounting",
+      "signal": "Fixed income AM. Despite accounting title, client servicing is primary.",
+      "exclusion": "Role Exclusion 17 — client servicing as primary.",
+      "key_signals": [
+        "client servicing required",
+        "client account maintenance"
+      ]
+    },
+    {
+      "company": "Tradable",
+      "title": "Relationship Manager / Capital Markets",
+      "signal": "Capital markets syndication platform. Role is core relationship management.",
+      "exclusion": "Role Exclusion 17 — relationship management as primary.",
+      "key_signals": [
+        "relationship manager",
+        "client relationship primary"
+      ]
+    },
+    {
+      "company": "Second Horizon Capital",
+      "title": "Asset Management role",
+      "signal": "Impact RE investment company. Lease negotiation, financing document review, property management coordination as primary.",
+      "exclusion": "Role Exclusion 18 — primary asset manager / external representative.",
+      "key_signals": [
+        "lease negotiation",
+        "financing documents review",
+        "property management coordination"
+      ]
+    },
+    {
+      "company": "Best Ever CRE",
+      "title": "Any role",
+      "signal": "Real estate content platform and media company.",
+      "exclusion": "Exclusion 5 — non-financial content/media company.",
+      "key_signals": [
+        "real estate content",
+        "media platform",
+        "podcast"
+      ]
+    },
+    {
+      "company": "Diald AI",
+      "title": "Any role",
+      "signal": "CRE AI/technology platform company.",
+      "exclusion": "Exclusion 5 — technology platform company.",
+      "key_signals": [
+        "CRE technology platform",
+        "AI platform",
+        "proptech"
+      ]
+    },
+    {
+      "company": "C2FO",
+      "title": "Any finance role",
+      "signal": "Working capital and supply chain finance platform.",
+      "exclusion": "Exclusion 5 — working capital/payments platform.",
+      "key_signals": [
+        "working capital platform",
+        "supply chain finance"
+      ]
+    },
+    {
+      "company": "WinOps",
+      "title": "CRE Portfolio Asset Management Analyst",
+      "signal": "JD explicitly states: outsourced asset management, fund administration, back-office functions for clients. White-glove boutique approach.",
+      "exclusion": "Exclusion 1 — direct competitor. JD language is unambiguous: they provide outsourced AM and fund admin to clients = Company XYZ PSS + CFO service lines.",
+      "key_signals": [
+        "outsourced asset management",
+        "fund administration",
+        "back-office for clients",
+        "clients focus on raising capital"
+      ]
+    },
+    {
+      "company": "Pier 4 Ltd",
+      "title": "Asset Management / Analyst",
+      "signal": "Private REIT investing in multifamily. Role involves directing property managers.",
+      "exclusion": "Role Exclusion 18 — acting as landlord representative, directing property management.",
+      "key_signals": [
+        "direction to property managers",
+        "building management",
+        "landlord representative"
+      ]
+    },
+    {
+      "company": "Slash",
+      "title": "Partnerships Lead — Private Equity",
+      "signal": "Partnership development — external relationship management as primary.",
+      "exclusion": "Role Exclusion 17 — relationship management / partnerships as primary.",
+      "key_signals": [
+        "partnerships lead",
+        "partnership development",
+        "external relationship management primary"
+      ]
+    },
+    {
+      "company": "Metaprise",
+      "title": "Strategic Partnerships",
+      "signal": "Strategic partnerships role — external relationship management primary.",
+      "exclusion": "Role Exclusion 17 — relationship management as primary.",
+      "key_signals": [
+        "strategic partnerships",
+        "relationship management"
+      ]
+    },
+    {
+      "company": "Alpha IR Group / Alpha Advisory Group",
+      "title": "Financial Analyst",
+      "signal": "Delivers Investor Relations, Communications, IPO Advisory to corporate clients. Advisory IS the product.",
+      "exclusion": "Formal Activity Exclusion A — the company's entire business is delivering advisory services to clients. Even analytical roles support the advisory product delivery, not internal operations.",
+      "key_signals": [
+        "investor relations advisory",
+        "IPO advisory",
+        "advisory to clients",
+        "advisory is the product"
+      ]
+    },
+    {
+      "company": "Hiive",
+      "title": "VP, Investments",
+      "signal": "External representation, fiduciary ownership, investment decision-making, legal, valuation, governance responsibility.",
+      "exclusion": "Role Exclusion 18 — primary asset manager / external representative.",
+      "key_signals": [
+        "external representation",
+        "fiduciary ownership",
+        "investment decision-making",
+        "governance responsibility"
+      ]
+    },
+    {
+      "company": "Gilder Gagnon Howe and Co",
+      "title": "Research Analyst",
+      "signal": "Registered broker-dealer. JD describes client-facing brokerage/advisory role — managing client accounts, growth investing for clients.",
+      "exclusion": "Broker-dealer exclusion (v15) + role is client-facing advisory. Not viable.",
+      "key_signals": [
+        "registered broker-dealer",
+        "member finra",
+        "client accounts",
+        "advisory for clients"
+      ]
+    },
+    {
+      "company": "Ladenburg Thalmann",
+      "title": "Managing Director Investment Banking",
+      "signal": "IB with equity research. But role is primarily relationship management, business development, and client relationships — not analytical backend.",
+      "exclusion": "Role Exclusion 17 — relationship management / BD as primary dominant function. Commission-based comp confirms sales/RM primary.",
+      "key_signals": [
+        "relationship management",
+        "business development",
+        "client relationships primary",
+        "revenue targets"
+      ]
+    },
+    {
+      "company": "Transbridge Advisors",
+      "title": "VP of Investment Banking",
+      "signal": "#1 Seller of US MSBs and Core Banking Software. Sells banking software and MSB infrastructure — not a financial services firm.",
+      "exclusion": "Exclusion 5 — non-financial technology/software company. Despite IB title, company sells core banking software. No investment management or financial analytics activity.",
+      "key_signals": [
+        "core banking software",
+        "banking dashboards",
+        "MSB software seller"
+      ]
+    },
+    {
+      "company": "Eastdil Secured",
+      "title": "2026 Experienced Analyst Program",
+      "signal": "Global real estate investment bank. Provides independent advisory and brokerage services on RE transactions. Advisory product = their deliverable.",
+      "exclusion": "Role exclusion — Eastdil is an RE investment bank whose product IS the advisory and transaction execution. Similar to Post Oak Group. The Analyst role IS the advisory product, not analytical backend support.",
+      "key_signals": [
+        "independent advice",
+        "creative actionable ideas",
+        "flawless execution",
+        "drive value for clients",
+        "advisory as product"
+      ]
+    },
+    {
+      "company": "Olive Asset Management",
+      "title": "Investment Director",
+      "signal": "HK-based investment firm. Delivers customized investment solutions, strategic asset allocation, alternative investment portfolios for clients.",
+      "exclusion": "Formal Activity Exclusion A — fiduciary investment advisory. Investment Director role involves delivering investment solutions and managing client portfolios = discretionary advisory. Role IS the product.",
+      "key_signals": [
+        "customized investment solutions",
+        "strategic asset allocation",
+        "investment portfolios for clients",
+        "investment director"
+      ]
+    },
+    {
+      "company": "RAM Realty Advisors",
+      "title": "Director, Asset Management",
+      "signal": "RE investment management firm, B+ deployed for institutional partners. Director Asset Management role — primary asset manager for portfolio assets.",
+      "exclusion": "Role Exclusion 18 — primary asset manager / external representative. Director of Asset Management at a RE investment manager = owns the asset-level decisions, primary contact with property managers, lenders, and partners. Despite institutional capital (which makes company viable), this specific role is the primary external representative.",
+      "key_signals": [
+        "director asset management",
+        "asset management primary",
+        "portfolio asset oversight",
+        "property-level decisions"
+      ]
+    },
+    {
+      "company": "Now CFO",
+      "title": "Controller",
+      "signal": "Provides full-service CFOs, controllers, and operational accountants to consult with clients. Their product IS outsourced CFO and accounting services.",
+      "exclusion": "Exclusion 1 — direct competitor. NOW CFO explicitly sells outsourced CFO, controller, and accounting services to clients = identical to Company XYZ CFO service line. NOTE: User flagged this as Viable — flag for human review. Framework says Not Viable (Exclusion 1).",
+      "key_signals": [
+        "full-service CFOs to clients",
+        "outsourced controllers",
+        "consulting with clients",
+        "fractional CFO"
+      ]
+    },
+    {
+      "company": "Heirloom Wealth Management",
+      "title": "Investment Analyst - Portfolio Management Track",
+      "signal": "JD: understanding unique needs of individuals, families, foundations. Manage portfolios with objectives of clients in mind. Build lasting relationships.",
+      "exclusion": "Formal Activity Exclusion C — personal wealth management for individuals and families. Core business = advisory + portfolio mgmt for individuals.",
+      "key_signals": [
+        "individuals families foundations",
+        "manage portfolios with objectives of clients",
+        "personal wealth",
+        "lasting relationships"
+      ]
+    },
+    {
+      "company": "Blue West Capital",
+      "title": "Any role",
+      "signal": "Commercial RE brokerage firm. Brokerage-driven revenue = transactional/advisory model.",
+      "exclusion": "Brokerage exclusion — commercial RE brokerage firms have transactional/advisory revenue model with limited outsourcing scope. Only viable if JD has clear analytical finance/data role matching Company XYZ services.",
+      "key_signals": [
+        "commercial real estate brokerage",
+        "brokerage firm",
+        "transactional advisory"
+      ]
+    },
+    {
+      "company": "Sunstone Real Estate Advisors",
+      "title": "Financial Analyst",
+      "signal": "National investment advisory and brokerage firm for manufactured housing/RV park communities. $10.2B in transactions. Strategic advisory, brokerage, capital markets services.",
+      "exclusion": "Brokerage/advisory exclusion — same as Blue West Capital. Primary business is brokerage and advisory execution. Despite Financial Analyst title, the firm's revenue model is transactional brokerage.",
+      "key_signals": [
+        "investment advisory firm",
+        "brokerage",
+        "advisory services to clients",
+        "transactional model"
+      ]
+    },
+    {
+      "company": "MergerTech",
+      "title": "Investment Banking Associate",
+      "signal": "IB for tech entrepreneurs. JD is only company description — no role responsibilities stated.",
+      "exclusion": "SHORT JD — insufficient content. Goes to Review, not Not Viable. Cannot assess from company description alone.",
+      "key_signals": [
+        "short JD",
+        "company description only",
+        "no role responsibilities"
+      ]
+    },
+    {
+      "company": "Jump Crypto NY",
+      "title": "Vice President Finance",
+      "signal": "Crypto firm. VP Finance role. Company name contains 'crypto' = company-level exclusion. No institutional LP capital or AUM signals in JD.",
+      "exclusion": "Exclusion 6 (crypto firm) — crypto companies are excluded by default unless they manage external institutional capital (LP investors, AUM). Jump Crypto is a crypto trading/technology firm, not an institutional fund manager.",
+      "key_signals": [
+        "crypto firm",
+        "company name: crypto",
+        "no institutional capital",
+        "vp finance crypto"
+      ]
+    },
+    {
+      "company": "Chevy Chase Trust",
+      "title": "Investment Systems & Operations Lead",
+      "signal": "Privately owned investment firm offering personalized financial advice and planning for individuals, families, and institutions.",
+      "exclusion": "Formal Activity Exclusion C — personal wealth management for individuals and families.",
+      "key_signals": [
+        "personalized financial advice",
+        "individuals families",
+        "personal wealth advisory"
+      ]
+    },
+    {
+      "company": "Americana Partners",
+      "title": "Buy-Side M&A Associate",
+      "signal": "Independent wealth advisory firm helping families and individuals manage substantial wealth. Despite M&A title, company desc confirms personal wealth management.",
+      "exclusion": "Formal Activity Exclusion C — wealth advisory for individuals and families. Company description is the signal: serving families and individuals with wealth management.",
+      "key_signals": [
+        "wealth advisory",
+        "individuals and families",
+        "managing substantial wealth",
+        "personal wealth"
+      ]
+    },
+    {
+      "company": "Lucid Capital",
+      "title": "Vice President, Investment Strategy",
+      "signal": "Investment firm focused on blockchain-based digital assets, DeFi protocols, tokenized RWA, Web3 infrastructure alongside traditional assets.",
+      "exclusion": "Exclusion 6 — crypto/DeFi/Web3 firm. JD explicitly describes DeFi protocols, blockchain-based assets, Web3 infrastructure as core focus.",
+      "key_signals": [
+        "DeFi protocols",
+        "blockchain-based digital assets",
+        "Web3 infrastructure",
+        "tokenized real world assets"
+      ]
+    },
+    {
+      "company": "ScaleUp Labs",
+      "title": "Senior Capital Formation Partner",
+      "signal": "Venture studio. Role: raise capital for ScaleUp Labs funds and support fundraising across portfolio companies. Strong LP network required.",
+      "exclusion": "Role Exclusion 10 — capital formation/fundraising as primary function = BD/sales primary. Role is sourcing and converting LPs.",
+      "key_signals": [
+        "capital formation",
+        "raise capital",
+        "fundraising",
+        "LP network",
+        "investor relationships"
+      ]
+    },
+    {
+      "company": "Community Ventures Inc",
+      "title": "Financial Controller",
+      "signal": "Non-profit real estate developer and property manager. Mission to improve communities and increase affordable housing supply.",
+      "exclusion": "Exclusion 4 — non-profit organization. Despite analytical finance role, company is explicitly a non-profit.",
+      "key_signals": [
+        "non-profit",
+        "community development",
+        "affordable housing",
+        "nonprofit mission"
+      ]
+    },
+    {
+      "company": "Launch (Development Finance Advisors)",
+      "title": "Associate",
+      "signal": "Transaction-based real estate consulting firm. Associate Consultant joining consulting engagements.",
+      "exclusion": "Exclusion 1 adjacent — consulting/advisory is the product. Company delivers consulting engagements to clients. Role supports the consulting deliverable.",
+      "key_signals": [
+        "real estate consulting firm",
+        "consulting engagements",
+        "advisory services",
+        "transaction-based consulting"
+      ]
+    },
+    {
+      "company": "Savant Wealth Management",
+      "title": "M&A Junior Analyst",
+      "signal": "Wealth management firm. M&A Junior Analyst role: 'intersection of business development, financial analysis, and relationship-building', deal origination.",
+      "exclusion": "Role Exclusion 10 (BD/origination primary) + Formal Exclusion C (wealth management firm). Despite analyst title, role is BD/origination focused at a personal wealth firm.",
+      "key_signals": [
+        "business development",
+        "deal origination",
+        "relationship-building",
+        "wealth management for individuals"
+      ]
+    },
+    {
+      "company": "SolomonEdwards",
+      "title": "Senior Investment Associate",
+      "signal": "Staffing/advisory firm. JD says 'We are partnering exclusively with a leading global asset management firm to hire...' = third-party posting on behalf of client.",
+      "exclusion": "Third-party/client-side JD — SolomonEdwards is posting on behalf of their client, not for themselves. Company XYZ targets the hiring organisation as the end client.",
+      "key_signals": [
+        "partnering exclusively with",
+        "to hire",
+        "third-party posting",
+        "staffing firm"
+      ]
+    },
+    {
+      "company": "SKBA Capital Management",
+      "title": "Investment Associate",
+      "signal": "Investment management firm managing equity, fixed income, and balanced portfolios for institutions AND private clients. Role includes trading support function.",
+      "exclusion": "Broker-dealer adjacent — manages portfolios for private clients alongside institutions. Trading responsibilities confirm broker-dealer adjacent model. Portfolio management for retail/private clients = Not Viable.",
+      "key_signals": [
+        "managing portfolios for private clients",
+        "trading responsibilities",
+        "investment management for private clients and institutions",
+        "broker-dealer adjacent"
+      ]
+    },
+    {
+      "company": "Sardine",
+      "title": "FP&A Analyst",
+      "signal": "Fraud prevention and AML compliance tech platform. Company provides fraud detection software to banks, fintechs, retailers worldwide. FP&A is internal role at a tech company.",
+      "exclusion": "Exclusion 5 — non-financial tech platform. Sardine is a fraud/AML technology company. Despite FP&A role, company type is too far from Company XYZ's institutional finance client base. No investment management, deal activity, or financial services outsourcing need.",
+      "key_signals": [
+        "fraud prevention platform",
+        "AML compliance platform",
+        "risk technology",
+        "fintech fraud detection",
+        "not a financial services firm"
+      ]
+    },
+    {
+      "company": "PRP Advisors",
+      "title": "Analyst",
+      "signal": "Subsidiary of Balbec Capital (specialty finance/loans). Analyst in due diligence and transaction management group for asset-based lending.",
+      "exclusion": "Role is loan processing and asset-based lending data work — not investment analytics or financial modelling. Due diligence in a lending context = operational data work, not Company XYZ RIS scope.",
+      "key_signals": [
+        "due diligence transaction management",
+        "loan-level data",
+        "asset-based lending",
+        "specialty finance lender operations"
+      ]
+    },
+    {
+      "company": "Essential Properties Realty Trust",
+      "title": "Asset Management Analyst",
+      "signal": "Publicly traded REIT (NYSE: EPRT). Role: lease administration, abstract leases, tenant onboarding, post-closing deliverables, communications with tenants, coordinate site visits, work with brokers/legal/counsel on dispositions, collections process, rent tracking.",
+      "exclusion": "REIT role exclusion — property-level execution not analytical finance. Despite being a REIT (company passes pre-filter), the role is primarily lease administration, tenant/broker/legal liaison, and collections — not financial modelling, investor reporting, or portfolio analytics. REIT company type never excludes but role is still assessed independently.",
+      "key_signals": [
+        "lease administration",
+        "tenant onboarding",
+        "coordinate site visits",
+        "work with brokers legal counsel",
+        "collections process",
+        "rent payments tracking"
+      ]
+    },
+    {
+      "company": "Parameta Solutions",
+      "title": "Associate Derivatives Product Manager",
+      "signal": "Data & Analytics division of TP ICAP Group. Sells OTC derivatives data products to clients. Role: develop data products, quantitative evaluation of broking data, client-facing data product strategy.",
+      "exclusion": "Exclusion 5 — data product vendor company. Parameta sells proprietary OTC data TO financial firms. Despite quantitative and analytical skills required, the company is a market data vendor not a financial services firm. Company XYZ's client base is institutional finance, not technology/data companies that serve finance.",
+      "key_signals": [
+        "data analytics division of",
+        "data products to clients",
+        "otc data vendor",
+        "market data provider"
+      ]
+    },
+    {
+      "company": "Innova Solutions",
+      "title": "Fund Accountant III",
+      "signal": "The role of Fund Accountant III involves financial reporting, reconciliations, and compliance with GAAP, which aligns with Company XYZ's CFO service line. However, the JD is posted by Innova Solutions o. Human correction: Hiring on behalf of a client",
+      "decision": "Not Viable",
+      "score": 0.5,
+      "service_line": "CFO",
+      "seniority": "Mid",
+      "reason": "Corrected from Review to Not Viable (Medium confidence). Hiring on behalf of a client",
+      "added_by": "feedback",
+      "added_at": "2026-07-08T09:48:57.344216+00:00"
+    }
+  ]
+}

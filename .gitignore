@@ -1,0 +1,19 @@
+# Keys and personal settings
+.env
+
+# Installed tools (rebuilt from requirements-pinned.txt)
+venv/
+landagent/
+__pycache__/
+*.pyc
+
+# Your own business files (the repository includes examples in sample_data/)
+/excluded_companies.xlsx
+/job_posts.xlsx
+/lead_generation_output*.xlsx
+examples_pending_review.json
+
+# Local working files
+local_only/
+*.db
+*.log
